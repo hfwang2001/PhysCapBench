@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" role="img" aria-labelledby="title desc">
 <title id="title">PhysCapBench Star History</title>
-<desc id="desc">Cumulative currently retained stars from 2026-11-22 through 2026-11-30. Latest: 710 stars.</desc>
+<desc id="desc">Cumulative currently retained stars from 2026-11-22 through 2026-11-30. Latest: 711 stars.</desc>
 <rect width="900" height="460" rx="12" fill="#ffffff"/>
 <g font-family="Arial, Helvetica, sans-serif">
 <text x="450.00" y="38.00" font-size="24" fill="#1f2328" text-anchor="middle">Star History</text>
@@ -20,7 +20,7 @@
 <text x="455.00" y="396.00" font-size="13" fill="#656d76" text-anchor="middle">Nov 26</text>
 <text x="642.50" y="396.00" font-size="13" fill="#656d76" text-anchor="middle">Nov 28</text>
 <text x="830.00" y="396.00" font-size="13" fill="#656d76" text-anchor="middle">Nov 30</text>
-<polyline points="80.00,368.65 173.75,368.65 267.50,368.65 361.25,325.45 455.00,288.32 548.75,239.39 642.50,190.45 736.25,140.84 830.00,130.38" fill="none" stroke="#ed9148" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="80.00,368.65 173.75,368.65 267.50,368.65 361.25,325.45 455.00,288.32 548.75,239.39 642.50,190.45 736.25,140.84 830.00,130.04" fill="none" stroke="#ed9148" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="80.00" cy="368.65" r="3" fill="#ed9148"/>
 <circle cx="173.75" cy="368.65" r="3" fill="#ed9148"/>
 <circle cx="267.50" cy="368.65" r="3" fill="#ed9148"/>
@@ -29,8 +29,8 @@
 <circle cx="548.75" cy="239.39" r="3" fill="#ed9148"/>
 <circle cx="642.50" cy="190.45" r="3" fill="#ed9148"/>
 <circle cx="736.25" cy="140.84" r="3" fill="#ed9148"/>
-<circle cx="830.00" cy="130.38" r="3" fill="#ed9148"/>
-<text x="830.00" y="118.38" font-size="15" fill="#ed9148" text-anchor="end">710 stars</text>
+<circle cx="830.00" cy="130.04" r="3" fill="#ed9148"/>
+<text x="830.00" y="118.04" font-size="15" fill="#ed9148" text-anchor="end">711 stars</text>
 <text x="450.00" y="421.00" font-size="13" fill="#656d76" text-anchor="middle">Date (Asia/Shanghai)</text>
 <text x="80.00" y="445.00" font-size="11" fill="#656d76" text-anchor="start">From 2026-11-22 · Updated 2026-11-30</text>
 <text x="830.00" y="445.00" font-size="11" fill="#656d76" text-anchor="end">GitHub stargazer history</text>
