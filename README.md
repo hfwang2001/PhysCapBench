@@ -214,5 +214,5 @@ Data: [hfwang01/PhysCapBench](https://huggingface.co/datasets/hfwang01/PhysCapBe
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/star-history/dark.svg">
-  <img alt="PhysCapBench Star History since November 22, 2026" src="assets/star-history/light.svg" width="800">
+  <img alt="PhysCapBench Star History since November 24, 2026" src="assets/star-history/light.svg" width="800">
 </picture>

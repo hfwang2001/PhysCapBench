@@ -9,7 +9,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = 'hfwang2001/PhysCapBench'
-START = date(2026, 11, 22)
+START = date(2026, 11, 24)
 TZ = ZoneInfo('Asia/Shanghai')
 
 
