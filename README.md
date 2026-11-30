@@ -208,4 +208,4 @@ The README overview is exported directly from `figures/physcapbench_overview.pdf
 
 Evaluation code is provided under the [MIT license](LICENSE). Benchmark-authored annotations and metadata are CC BY 4.0; source videos and reproduced source material retain their original terms. See [data sources and terms](docs/data_sources.md). The complete video collection is subject to non-commercial research restrictions from some upstream sources.
 
-Data: [hfwang01/PhysCapBench](https://huggingface.co/datasets/hfwang01/PhysCapBench). Code: [hfwang2001/PhysCapBench](https://github.com/hfwang2001/PhysCapBench).
+[Dataset on Hugging Face](https://huggingface.co/datasets/hfwang01/PhysCapBench) · [Code on GitHub](https://github.com/hfwang2001/PhysCapBench)
