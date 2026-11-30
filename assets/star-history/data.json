@@ -1,0 +1,44 @@
+{
+  "repository": "hfwang2001/PhysCapBench",
+  "start_date": "2026-11-22",
+  "timezone": "Asia/Shanghai",
+  "meaning": "Cumulative currently retained stars by starring date; stars before the displayed range are included in the baseline.",
+  "points": [
+    {
+      "date": "2026-11-22",
+      "stars": 4
+    },
+    {
+      "date": "2026-11-23",
+      "stars": 4
+    },
+    {
+      "date": "2026-11-24",
+      "stars": 4
+    },
+    {
+      "date": "2026-11-25",
+      "stars": 132
+    },
+    {
+      "date": "2026-11-26",
+      "stars": 242
+    },
+    {
+      "date": "2026-11-27",
+      "stars": 387
+    },
+    {
+      "date": "2026-11-28",
+      "stars": 532
+    },
+    {
+      "date": "2026-11-29",
+      "stars": 679
+    },
+    {
+      "date": "2026-11-30",
+      "stars": 710
+    }
+  ]
+}

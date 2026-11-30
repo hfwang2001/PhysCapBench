@@ -212,9 +212,7 @@ Data: [hfwang01/PhysCapBench](https://huggingface.co/datasets/hfwang01/PhysCapBe
 
 ## Star History
 
-<a href="https://www.star-history.com/#hfwang2001/PhysCapBench&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=hfwang2001/PhysCapBench&amp;type=Date&amp;theme=dark">
-    <img alt="PhysCapBench Star History" src="https://api.star-history.com/svg?repos=hfwang2001/PhysCapBench&amp;type=Date" width="800">
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/star-history/dark.svg">
+  <img alt="PhysCapBench Star History since November 22, 2026" src="assets/star-history/light.svg" width="800">
+</picture>
